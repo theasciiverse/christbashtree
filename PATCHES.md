@@ -64,8 +64,10 @@ Changed:
 
 ## Windows ARM64
 
-- v2018.01.13-av.2 adds a native Windows ARM64 build (aarch64-pc-windows-gnu),
+- v2018.01.13-av.3 adds a native Windows ARM64 build (aarch64-pc-windows-gnu),
   cross-built like the x64 one, with llvm-mingw 20261202 (pinned by
-  sha256) in place of apt's MinGW-w64; no source change.
-- macOS archives in v2018.01.13-av.2 are carried over unchanged from v2018.01.13-av.1 (Mac
+  sha256) in place of apt's MinGW-w64; no source change. (av.2 lost its
+  x64 zip: both Windows builds uploaded an artifact named "windows";
+  each now uses its target's name.)
+- macOS archives in v2018.01.13-av.3 are carried over unchanged from v2018.01.13-av.1 (Mac
   runners oversubscribed; no Mac-side change).
